@@ -9,7 +9,7 @@ agent orchestration, observability, and high-performance software.
 
 - [Fast Order Book Suite](https://github.com/Sandesh816/fast-order-book-suite) —
   C++17 matching engine and asynchronous Python/gRPC risk gateway, benchmarked
-  at 10.4M events/s and 42 ns median engine latency.
+  at 10.7M events/s and 41 ns median engine latency.
 
 - [Emerging-Memory Systems Research](https://doi.org/10.1109/IISWC59245.2023.00022) —
   Cross-layer performance and neural-network reliability research presented at
